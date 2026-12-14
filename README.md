@@ -28,4 +28,4 @@ THINGS TO IMPROVE
 2. Make better slots for the shutters & on/off switch
 3. Slot to change batteries/rechargable battery unit
 4. Update the code to be able to go view the photos using the built in touchscreen feature on the screen
-5. Make the live finder more smoother
+5. Make the live finder smoother
