@@ -2,12 +2,12 @@
 
 
 
-**DESCRIPTION **
+DESCRIPTION 
 
 
 I am building a portable digital camera from scratch. Using an ESP32-CAM module as the main microcontroller, I will connect an LCD screen for a live viewfinder, a microSD card to save photos, push buttons for the shutter and controls, and a battery circuit. 3D print a custom handheld case to fit all the electronics into a complete, working device.
 
-**PARTS LIST **
+PARTS LIST 
 
 Microcontroller & Camera: ESP32-S3-CAM development board (N16R8, 16 MB Flash / 8 MB PSRAM) with an OV3660 camera module
 
@@ -21,7 +21,7 @@ Power Control: 1 × 3-pin SPDT slide switch (optional, for physical on/off switc
 
 3 AA Alkaline Batteries 
 
-**THINGS TO IMPROVE  **
+THINGS TO IMPROVE  
 
 
 1. Case with mounts to fit everything
